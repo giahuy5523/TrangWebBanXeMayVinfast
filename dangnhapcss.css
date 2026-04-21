@@ -1,0 +1,210 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Be Vietnam Pro',sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+/* Dòng 1 menu */
+.dong1 {
+    display: flex;
+    align-items: center;
+    padding: 15px 50px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+
+}
+
+/* LOGO */
+.logo img {
+    width: 120px;
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    gap:25px;
+    margin-right:50px;
+    margin-left:250px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    color: #ffcc00;
+}
+
+/* SEARCH */
+.timkiem{
+    display: flex;
+    width: 260px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    overflow: hidden;
+    background: white;
+    margin-left:10px;
+}
+
+.timkiem input {
+    flex: 1;
+    padding: 8px 12px;
+    border: none;
+    outline: none;
+}
+
+.timkiem button {
+    background: #ffcc00;
+    border: none;
+    padding: 0 12px;
+    cursor: pointer;
+}
+
+.dangnhapdangky {
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 50px;
+    position: relative;
+}
+    .dangnhapdangky:hover .user-icon-show {
+        display: block;
+    }
+
+.dangnhapdangky-show {
+    display: none;
+    position: absolute;
+    text-align: center;
+    background-color: black;
+    font-size: 12px;
+    color: white;
+    width: 100px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.giohang{
+    font-size: 20px;
+    margin-left: 10px;
+}
+
+    .giohang:hover {
+        color: #ffcc00;
+    }
+/* thông tin trang */
+.thongtintrang {
+    padding: 15px 50px;
+    color: gray;
+}
+    .thongtintrang span {
+        font-weight: bold;
+    }
+
+/* đăng nhập */
+.dong2{
+    width: 400px;
+    margin: 50px auto;
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.dong2 h2 {
+    margin-bottom: 10px;
+    padding:10px;
+}
+
+    .dong2 a {
+        color: orange;
+        text-decoration: none;
+    }
+
+        .dong2 a:hover {
+            border-bottom: 1px solid orange;
+        }
+form {
+    text-align: left;
+    margin-top: 20px;
+}
+
+form label {
+    display: block;
+    margin: 10px 0 5px;
+}
+form label span{
+    color: red;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.quenmk {
+    font-size: 13px;
+    margin: 10px 0;
+}
+
+.quenmk a {
+    color: blue;
+}
+
+/* nút đăng nhập*/
+button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background: #ffcc00;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+    background: #e6b800;
+}
+
+/* MXH */
+.social-text {
+    margin: 20px 0 10px;
+}
+
+.dangnhapcachkhac {
+    display: flex;
+    gap: 10px;
+}
+
+    .dangnhapcachkhac button {
+        flex: 1;
+        color: white;
+        padding: 10px;
+        border: none;
+        cursor: pointer;
+    }
+
+.facebook {
+    background: #3b5998;
+}
+
+.google {
+    background: #db4437;
+}
+
+/* Dòng 3 */
+.dong3 {
+    margin-top: 50px;
+    background: #0f87b3;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 0;
+}
